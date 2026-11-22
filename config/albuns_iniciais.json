@@ -1,0 +1,90 @@
+[
+{
+  "model": "albuns.album",
+  "pk": 1,
+  "fields": {
+    "titulo": "Thriller",
+    "artista": "Michael Jackson",
+    "ano": 1982,
+    "avaliacao": 9.6,
+    "codigo_catalogo": "CAT-000"
+  }
+},
+{
+  "model": "albuns.album",
+  "pk": 2,
+  "fields": {
+    "titulo": "Abbey Road",
+    "artista": "The Beatles",
+    "ano": 1969,
+    "avaliacao": 9.4,
+    "codigo_catalogo": "CAT-000"
+  }
+},
+{
+  "model": "albuns.album",
+  "pk": 3,
+  "fields": {
+    "titulo": "Back in Black",
+    "artista": "AC/DC",
+    "ano": 1980,
+    "avaliacao": 9.2,
+    "codigo_catalogo": "CAT-000"
+  }
+},
+{
+  "model": "albuns.album",
+  "pk": 4,
+  "fields": {
+    "titulo": "The Dark Side of the Moon",
+    "artista": "Pink Floyd",
+    "ano": 1973,
+    "avaliacao": 9.8,
+    "codigo_catalogo": "CAT-000"
+  }
+},
+{
+  "model": "albuns.album",
+  "pk": 5,
+  "fields": {
+    "titulo": "21",
+    "artista": "Adele",
+    "ano": 2011,
+    "avaliacao": 8.9,
+    "codigo_catalogo": "CAT-000"
+  }
+},
+{
+  "model": "albuns.album",
+  "pk": 6,
+  "fields": {
+    "titulo": "1989",
+    "artista": "Taylor Swift",
+    "ano": 2014,
+    "avaliacao": 9.1,
+    "codigo_catalogo": "CAT-000"
+  }
+},
+{
+  "model": "albuns.album",
+  "pk": 7,
+  "fields": {
+    "titulo": "Nevermind",
+    "artista": "Nirvana",
+    "ano": 1991,
+    "avaliacao": 9.3,
+    "codigo_catalogo": "CAT-000"
+  }
+},
+{
+  "model": "albuns.album",
+  "pk": 8,
+  "fields": {
+    "titulo": "Random Access Memories",
+    "artista": "Daft Punk",
+    "ano": 2013,
+    "avaliacao": 9.0,
+    "codigo_catalogo": "CAT-000"
+  }
+}
+]
