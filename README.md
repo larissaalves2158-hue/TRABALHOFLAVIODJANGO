@@ -89,3 +89,83 @@ config/albuns_iniciais.json.
 
 O Django deve funcionar na porta 8000 e o
 React na porta 5173.
+
+
+
+
+
+
+
+## Atividade M2 – Parte 2
+
+### Integração com banco de dados relacional MySQL
+
+Na segunda etapa do projeto SONORA – Minha Coleção de Álbuns, foi realizada a integração do backend Django com o banco de dados relacional MySQL, substituindo o SQLite utilizado anteriormente.
+
+### Tecnologias utilizadas
+
+- Python
+- Django
+- React
+- Vite
+- MySQL Server 8.4.13
+- MySQL Workbench
+- MySQLclient
+- Python-dotenv
+- Git e GitHub
+
+### Configuração do banco de dados
+
+1. Instalar o MySQL Server 8.4 ou superior e o MySQL Workbench.
+2. Criar o banco de dados `sonora`.
+3. Criar o usuário `sonora_user` e conceder permissões sobre o banco sonora.
+4. Copiar o arquivo `.env.example` para um arquivo `.env` e preencher as credenciais locais.
+5. Criar e ativar o ambiente virtual Python.
+6. Instalar as dependências do projeto.
+
+`python -m pip install -r requirements.txt`
+
+### Criação das tabelas
+
+`python config/manage.py migrate`
+
+### Importação dos dados iniciais
+
+Em um banco novo e vazio, executar:
+
+`python config/manage.py loaddata config/albuns_iniciais.json`
+
+### Inicialização do backend
+
+`python config/manage.py runserver`
+
+Endereço: http://127.0.0.1:8000/
+
+### Inicialização do frontend
+
+Em um segundo terminal, executar:
+
+`cd frontend`
+
+`npm install`
+
+`npm run dev`
+
+Endereço: http://localhost:5173/
+
+### Testes realizados
+
+- Conexão entre Python e MySQL.
+- Integração entre Django e MySQL.
+- Criação automática das tabelas por meio das migrations.
+- Importação dos oito álbuns iniciais.
+- Cadastro de novos álbuns pela interface React.
+- Persistência dos dados após a reinicialização do sistema.
+
+### Segurança
+
+As credenciais de acesso ao banco de dados são armazenadas em variáveis de ambiente. O arquivo `.env` não é disponibilizado no repositório, garantindo que as senhas locais não sejam publicadas.
+
+### Conclusão
+
+A integração com o MySQL permite o armazenamento persistente dos registros, mantendo a comunicação entre o frontend React, o backend Django e o banco de dados relacional.
